@@ -87,9 +87,9 @@ public class MainActivity extends AppCompatActivity {
 			startActivity(intent);
 		});
 		
-		imageview1.setOnLongClickListener(_v -> return true);
+		imageview1.setOnLongClickListener(_v -> true);
 		
-		textview4.setOnLongClickListener(_v -> return true);
+		textview4.setOnLongClickListener(_v -> true);
 		
 		textview4.setOnClickListener(_v -> {
 			intent.setAction(Intent.ACTION_VIEW);
